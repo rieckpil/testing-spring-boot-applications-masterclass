@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   verify-spring-boot-run:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     name: Verify spring-boot:run startup
     steps:
       - name: Checkout code
@@ -38,7 +38,7 @@ jobs:
           docker compose down
 
   verify-spring-boot-test-run:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     name: Verify spring-boot:test-run startup
     steps:
       - name: Checkout code
